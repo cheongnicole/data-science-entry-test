@@ -1,3 +1,6 @@
+from numbers import Number
+
+
 def check_divisibility(num, divisor):
     """
     Task 1
@@ -5,10 +8,13 @@ def check_divisibility(num, divisor):
     - Both num and divisor must be numeric.
     - Return True if num is divisible by divisor, False otherwise.
     """
-    return
+    if not isinstance(num, Number) or not isinstance(divisor, Number):
+        return False
+
+    return num % divisor == 0
 
 
 # Task 2
 # Invoke the function "check_divisibility" using the following scenarios:
-# - 10, 2
-# - 7, 3
+print(check_divisibility(10, 2))
+print(check_divisibility(7, 3))

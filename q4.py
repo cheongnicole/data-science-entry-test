@@ -5,10 +5,13 @@ def string_reverse(s):
     - s must be a string.
     - Return the reversed string.
     """
-    return
+    if not isinstance(s, str):
+        return "s must be a string"
+
+    return s[::-1]
 
 
 # Task 2
 # Invoke the function "string_reverse" using the following scenarios:
-# - "Hello World"
-# - "Python"
+print(string_reverse("Hello World"))
+print(string_reverse("Python"))
